@@ -1,0 +1,23 @@
+# Java / Tomcat / Maven
+*.class
+*.war
+*.jar
+*.log
+*.tmp
+*.bak
+
+# Maven target folder
+target/
+build/
+out/
+
+# IDE folders
+/.idea/
+/.vscode/
+/.settings/
+/.classpath
+/.project
+
+# System files
+.DS_Store
+Thumbs.db
